@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Rules",
+    "description": "Presents the non-comment lines of a bundled document to every agent as the session's rules, in every request; whole lines starting with # are stripped."
+  }
+}

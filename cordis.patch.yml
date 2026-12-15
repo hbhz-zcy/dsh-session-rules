@@ -1,0 +1,11 @@
+# dsh-session-rules — show one document to every agent as its session rules.
+#
+# The row's only config is `file`: relative to this package (or absolute).
+# Whole lines whose first non-whitespace character is `#` are comments: they are
+# dropped and the remaining lines are joined into the text that gets presented.
+# The document is re-read and re-parsed on every prompt assembly, so edits apply live.
+- insert:
+    - id: session-rules
+      name: dsh-session-rules
+      config:
+        file: rules.md

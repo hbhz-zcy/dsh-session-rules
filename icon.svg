@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Session Rules">
+  <rect width="64" height="64" rx="14" fill="#1f9d55"/>
+  <path d="M20 13h17l9 9v28a4 4 0 0 1-4 4H20a4 4 0 0 1-4-4V17a4 4 0 0 1 4-4z" fill="#ffffff"/>
+  <path d="M37 13v10h10" fill="none" stroke="#1f9d55" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M24 33h16M24 40h16M24 47h10" stroke="#1f9d55" stroke-width="3" stroke-linecap="round"/>
+</svg>
