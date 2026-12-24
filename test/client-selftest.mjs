@@ -126,7 +126,7 @@ await test('registers the module under the package name and exposes the plugin s
   assert.ok(registered, 'window.__ModuleLoader__.load was called')
   assert.equal(registered.id, packageName)
   const plugin = registered.factory(() => ({}))
-  assert.deepEqual(plugin.inject, ['slots', 'locale', 'remote', 'remote.pluginManager', 'remote.desktopFiles'])
+  assert.deepEqual(plugin.inject, ['slots', 'locale', 'remote', 'remote:pluginManager', 'remote:desktopFiles'])
   assert.equal(typeof plugin.apply, 'function')
 })
 

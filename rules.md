@@ -10,3 +10,4 @@
 如果必须使用 `Get-Content`，请务必强制带上 `-Encoding UTF8` 参数。  
 如需用 Node.js 提取，请使用：`node -e "process.stdout.write(require('fs').readFileSync(process.argv[1], 'utf8'))" "文件名"`。
 永远不要假设系统默认编码是 UTF-8。  
+DSH 版本更新后重建配置时，重启功能一律按 restartadd 手册的托盘版本（第 01 项：向 app.asar 注入托盘「重启 DeepSeek Harness」菜单）；不要改用页面内重启按钮或 dsh-restart-button 插件。
